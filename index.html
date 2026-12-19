@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Student Experience Portfolio</title>
+    <meta
+      name="claude:search"
+      content="Personal portfolio of John Valentine Pingol, a BIT-CT3A student. Shows about me, five skills, a Student Experience Survey System project, an Arduino Uno LCD DHT11 project, and contact details. Blue and white design with a sticky header showing Home, About, Projects and Contact."
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Source+Sans+3:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="nav">
+        <a class="logo" href="#home"><img src="JV.jpg" alt="" />John Valentine Pingol</a>
+        <ul id="links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <section class="hero" id="home">
+      <div class="wrap">
+        <div>
+          <h1>Student Experience Portfolio</h1>
+          <p>
+            Hi, I'm John Valentine Pingol, a college student taking BIT-CT3A. I build things with
+            HTML and CSS, Arduino hardware, and databases.
+          </p>
+          <div class="row">
+            <a class="btn" href="#projects">View my projects</a
+            ><a class="btn alt" href="#contact">Contact me</a>
+          </div>
+        </div>
+        <img class="pic" src="JV.jpg" alt="Portrait of John Valentine Pingol" />
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap">
+        <h2>About me</h2>
+        <p style="max-width: 68ch">
+          I am John Valentine Pingol, a college student taking BIT-CT3A. I am interested in
+          technology, computers, and learning new skills. I want to improve my knowledge and become
+          a successful IT professional in the future.
+        </p>
+        <p style="max-width: 68ch; color: var(--mut)">
+          This portfolio is for my teacher, classmates, future employers, and anyone interested in
+          my skills and projects.
+        </p>
+      </div>
+    </section>
+
+    <section class="alt-bg" id="skills">
+      <div class="wrap">
+        <h2>Skills I can demonstrate</h2>
+        <ul class="skills">
+          <li>HTML and CSS</li>
+          <li>Basic Arduino Hardware</li>
+          <li>Database Management</li>
+          <li>Problem-Solving</li>
+          <li>Communication and Teamwork</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <h2>Class projects</h2>
+        <div class="proj">
+          <div class="pimg">
+            <img id="is" src="Project1.jpg" alt="Student Survey System dashboard" />
+          </div>
+          <div>
+            <h3>Student Experience Survey System</h3>
+            <p>
+              Understanding students' experiences and opinions is important for improving the
+              quality of education. Collecting and organizing survey responses manually takes a lot
+              of time and effort. This system lets students answer questions about their academic
+              experience, satisfaction with school services, quality of instruction, and the campus
+              environment on a digital platform.
+            </p>
+            <p>
+              This system is useful because it can easily collect, store, and organize student
+              feedback. Instead of using paper surveys, students can submit their responses online,
+              while administrators can review the results and identify areas that need improvement.
+              It can also help the school understand students’ concerns and determine which services
+              need more attention.
+            </p>
+          </div>
+        </div>
+
+        <div class="proj rev">
+          <div class="pimg">
+            <img id="ic" src="Project2.jpg" alt="Arduino Uno LCD DHT11 circuit" />
+          </div>
+          <div>
+            <h3>Arduino Uno LCD DHT11</h3>
+            <p>
+              This project proves that an Arduino Uno can monitor and display the surrounding
+              temperature and humidity in real time using a DHT11 sensor and an LCD.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt-bg" id="contact">
+      <div class="wrap">
+        <h2>Contact</h2>
+        <div class="contact">
+          <div class="cc">
+            <b>Email</b>
+            <p>pingoljohnvalentine@gmail.com</p>
+            <a class="btn" href="mailto:pingoljohnvalentine@gmail.com">Send email</a>
+            <button class="btn alt" data-copy="pingoljohnvalentine@gmail.com">Copy</button>
+          </div>
+          <div class="cc">
+            <b>Mobile number</b>
+            <p>09924161935</p>
+            <a class="btn" href="tel:09924161935">Call</a>
+            <button class="btn alt" data-copy="09924161935">Copy</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer>© John Valentine Pingol · Student Experience Portfolio</footer>
+    <div class="toast" id="toast" role="status"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
